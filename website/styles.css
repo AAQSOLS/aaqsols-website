@@ -924,6 +924,9 @@ h1, h2, h3, h4 {
 .portfolio-card-top--travel { background: linear-gradient(135deg, #CCFBF1, #99F6E4); }
 .portfolio-card-top--auto { background: linear-gradient(135deg, #FEE2E2, #FECACA); }
 .portfolio-card-top--lifestyle { background: linear-gradient(135deg, #F3E8FF, #E9D5FF); }
+.portfolio-card-top--industrial { background: linear-gradient(135deg, #DCFCE7, #BBF7D0); }
+.portfolio-card-top--education { background: linear-gradient(135deg, #CCFBF1, #99F6E4); }
+.portfolio-card-top--realestate { background: linear-gradient(135deg, #FFEDD5, #FED7AA); }
 
 .portfolio-card-body {
   padding: 24px;
@@ -967,6 +970,13 @@ h1, h2, h3, h4 {
 }
 
 .portfolio-link:hover { color: var(--blue-dark); }
+
+.portfolio-status {
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--muted);
+}
 
 .portfolio-cta .contact-box {
   display: block;
